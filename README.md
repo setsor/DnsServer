@@ -1,3 +1,5 @@
+> **FreeBSD / OPNsense integration (November 2026):** The local deployment of Technitium DNS Server **15.6.2** using a FreeBSD-native **.NET 10.0.15** runtime is documented in [FREEBSD-OPNSENSE-DEPLOYMENT.md](FREEBSD-OPNSENSE-DEPLOYMENT.md). This is an unofficial deployment record, not a new upstream Technitium release or a published binary asset.
+
 <p align="center">
 	<a href="https://technitium.com/dns/">
 		<img src="https://technitium.com/img/logo.png" alt="Technitium DNS Server" /><br />
